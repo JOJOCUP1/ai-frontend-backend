@@ -1,0 +1,37 @@
+/* Reset and base styles */
+:root {
+  --primary: #2D5A27;
+  --secondary: #4E342E;
+  --accent: #FFD54F;
+  --bg-soft: #F9FBE7;
+  --bg-white: #FFFFFF;
+  --text-dark: #212121;
+  --text-muted: #616161;
+  --border: #E0E0E0;
+  --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-soft);
+  color: var(--text-dark);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
